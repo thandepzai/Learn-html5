@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buổi 6 – Form Elements</title>
+    <style>
+      body { font-family: sans-serif; margin: 20px; background: #fafafa; }
+      form { background: white; padding: 20px; border-radius: 10px; width: 400px; }
+      label { display: block; margin-top: 10px; font-weight: bold; }
+      input, textarea, select { width: 100%; padding: 8px; margin-top: 5px; }
+      button { margin-top: 15px; padding: 10px 15px; }
+    </style>
+  </head>
+  <body>
+    <h1>🧮 Demo Form Elements</h1>
+    <form action="#" method="post">
+      <label for="name">Tên:</label>
+      <input id="name" type="text" name="name" required placeholder="Nhập tên..." />
+
+      <label for="email">Email:</label>
+      <input id="email" type="email" name="email" placeholder="Nhập email..." required />
+
+      <label for="city">Thành phố:</label>
+      <select id="city" name="city">
+        <option value="hn">Hà Nội</option>
+        <option value="hcm">TP. Hồ Chí Minh</option>
+      </select>
+
+      <label for="msg">Tin nhắn:</label>
+      <textarea id="msg" name="message" rows="4"></textarea>
+
+      <button type="submit">Gửi</button>
+      <button type="reset">Xóa</button>
+    </form>
+  </body>
+</html>
